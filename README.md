@@ -39,7 +39,7 @@ An end-to-end Deep Learning production system developed for an undergraduate the
 ---
 
 ## Repository Structure
-```text
+
 SDK-O/
 ├── app.py                  # Main Streamlit web application interface
 ├── requirements.txt        # Python dependencies (TensorFlow, Streamlit, Plotly, Pandas)
@@ -49,9 +49,11 @@ SDK-O/
 ├── dataset_final.csv       # Processed simulation trajectory dataset
 └── .streamlit/             # Streamlit theme configuration
 
+---
+
 ## How to Run Locally
+
 git clone https://github.com/azaliafd/SDK-O.git
 cd SDK-O
 pip install -r requirements.txt
 streamlit run app.py
-
